@@ -1,0 +1,202 @@
+/* Admin Styles for Crawl Story Plugin */
+
+.crawl-story-admin {
+    margin: 20px;
+}
+
+.crawl-story-container {
+    max-width: 1200px;
+    margin-top: 20px;
+}
+
+.crawl-story-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.crawl-story-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 18px;
+}
+
+.crawl-story-form {
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.crawl-story-select {
+    width: 100%;
+    max-width: 500px;
+    height: 40px;
+    padding: 6px 12px;
+    font-size: 14px;
+    border: 1px solid #7e8993;
+    border-radius: 4px;
+}
+
+#category-spinner {
+    margin-left: 10px;
+}
+
+#btn-sync {
+    height: 45px;
+    padding: 0 24px;
+    font-size: 16px;
+}
+
+#btn-sync .dashicons {
+    line-height: 45px;
+    font-size: 20px;
+}
+
+#btn-sync:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.crawl-story-progress {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f0f6fc;
+    border: 1px solid #0071a1;
+    border-radius: 4px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 30px;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2271b1 0%, #135e96 100%);
+    width: 0%;
+    transition: width 0.3s ease;
+    animation: progress-animation 2s ease-in-out infinite;
+}
+
+@keyframes progress-animation {
+    0% { width: 0%; }
+    50% { width: 100%; }
+    100% { width: 0%; }
+}
+
+.progress-text {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #135e96;
+    text-align: center;
+}
+
+.crawl-story-result {
+    margin-top: 20px;
+}
+
+.crawl-story-result .notice {
+    padding: 12px;
+    border-left: 4px solid #00a32a;
+    background: #fff;
+    margin: 0 0 15px 0;
+}
+
+.crawl-story-result .notice.notice-error {
+    border-left-color: #d63638;
+}
+
+.crawl-story-result .result-message {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.result-stats {
+    padding: 15px;
+    background: #f6f7f7;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+.result-stats h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.result-stats ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.result-stats li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.result-stats strong {
+    color: #135e96;
+    font-size: 16px;
+}
+
+.crawl-story-info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.crawl-story-info-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.crawl-story-info-table td:first-child {
+    width: 200px;
+}
+
+.crawl-story-info-table code {
+    background: #f6f7f7;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+/* Spinner */
+.spinner {
+    background: url(../../../../../../wp-admin/images/spinner.gif) no-repeat;
+    background-size: 20px 20px;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .crawl-story-select {
+        max-width: 100%;
+    }
+    
+    #btn-sync {
+        width: 100%;
+    }
+}
+
